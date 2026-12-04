@@ -471,6 +471,12 @@ p.miniPara {
     border-radius: 15px;
 }
 
+.imgContent a img[src="./img/shop.png"] {
+    width: 100%;
+    max-width: 375px;
+    height: auto;
+}
+
 .imgContent2 {
     display: flex;
     flex-wrap: wrap;
@@ -926,6 +932,12 @@ button[name=backSite] {
 }
 
 @media screen and (max-width: 767px) {
+
+     .imgContent a img[src="./img/shop.png"] {
+        width: 90vw;
+        max-width: 375px;
+        height: auto;
+    }
 
     h1 {
         width: 70%;
