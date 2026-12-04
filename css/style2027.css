@@ -469,8 +469,8 @@ p.miniPara {
     position: relative;
     width: 100%;
     max-width: 220px;
-    margin: 15px auto;
-    border-radius: 15px;
+    margin: 10px auto;
+    border-radius: 10px;
 }
 
 
