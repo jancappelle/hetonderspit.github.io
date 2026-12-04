@@ -1146,3 +1146,12 @@ button[name=backSite] {
         z-index: 20;
     }
 }
+@media screen and (max-width: 767px) and (orientation: portrait) {
+
+    .bgImage {
+        background-size: contain;
+        background-repeat: no-repeat;
+        background-position: center center;
+    }
+
+}
