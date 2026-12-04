@@ -944,6 +944,18 @@ button[name=backSite] {
 }
 }
 
+@media screen and (min-width: 768px) {
+    .shareBtn {
+        position: absolute;
+        top: 5%;
+        left: 5%;
+        transform: none;
+        display: flex;
+        align-items: center;
+        z-index: 20;
+    }
+}
+
 @media screen and (max-width: 767px) {
 
      .imgContent a img[src="./img/shop.png"] {
