@@ -1147,11 +1147,10 @@ button[name=backSite] {
     }
 }
 @media screen and (max-width: 767px) and (orientation: portrait) {
-
     .bgImage {
-        background-size: contain;
+        background-size: 120% auto;
         background-repeat: no-repeat;
-        background-position: center center;
+        background-position: center 55%;
     }
 
 }
