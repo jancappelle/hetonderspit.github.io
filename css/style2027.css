@@ -230,6 +230,7 @@ section {
     position: relative;
     min-height: 100vh;
     overflow: hidden;
+    background-color: #1A1B1D;
 }
 
 .bgImage {
@@ -237,6 +238,7 @@ section {
     inset: 0;
     background-size: cover;
     background-position: center;
+    background-repeat: no-repeat;
     z-index: 0;
     transition: opacity 1.5s ease-in-out;
     pointer-events: none;
