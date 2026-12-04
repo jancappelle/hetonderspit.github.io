@@ -468,24 +468,19 @@ p.miniPara {
 .imgContent img {
     position: relative;
     width: 100%;
-    max-width: 250px;
+    max-width: 220px;
     margin: 15px auto;
     border-radius: 15px;
 }
 
-.imgContent a[href*="bigcartel"] {
-    display: block;
-    width: min(90vw, 375px);
+
+.imgContent img.shopImage {
+    width: 450px;
+    max-width: 90vw;
+    height: auto;
     margin: 15px auto;
 }
 
-.imgContent a[href*="bigcartel"] img {
-    display: block;
-    width: 100%;
-    max-width: none;
-    height: auto;
-    margin: 0;
-}
 
 .imgContent2 {
     display: flex;
@@ -1069,6 +1064,26 @@ button[name=backSite] {
 }
 
 @media all and (min-width: 768px) and (max-width: 1024px) {
+ /* Logo links van de foto, maar onder de socials */
+    .heroLogo {
+        left: 5%;
+        top: 18%;
+    }
+
+    /* Socials linksboven */
+    .mainView .shareBtn {
+        position: absolute;
+        top: 5%;
+        left: 5%;
+        right: auto;
+        bottom: auto;
+        transform: none;
+        margin: 0;
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        z-index: 20;
+    }
 
     form.newsletterForm input[type=email] {
         width: 60%;
@@ -1078,6 +1093,7 @@ button[name=backSite] {
     .contactForm textarea {
         width: 60%;
     }
+   
 }
 
 @media all and (max-width: 320px) {
@@ -1113,5 +1129,20 @@ button[name=backSite] {
         display: flex;
         align-items: center;
         justify-content: center;
+    }
+}
+@media screen and (min-width: 768px) {
+    .mainView .shareBtn {
+        position: absolute;
+        top: 5%;
+        left: 5%;
+        right: auto;
+        bottom: auto;
+        transform: none;
+        margin: 0;
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        z-index: 20;
     }
 }
