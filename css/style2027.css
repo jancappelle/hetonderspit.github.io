@@ -974,9 +974,14 @@ button[name=backSite] {
     }
 
     .shareBtn {
-        left: 40%;
-        top: 50%;
+        position: absolute;
+        left: 50%;
+        top: 29%;
+        transform: translateX(-50%);
         z-index: 20;
+        display: flex;
+        align-items: center;
+        justify-content: center;
     }
 
     section {
@@ -1075,5 +1080,18 @@ button[name=backSite] {
 
     .footerBaner p.bolder {
         font-size: 0.8rem;
+    }
+}
+@media screen and (max-height: 767px) and (orientation: landscape) {
+
+    .shareBtn {
+        position: absolute;
+        left: 50%;
+        top: 14%;
+        transform: translateX(-50%);
+        z-index: 20;
+        display: flex;
+        align-items: center;
+        justify-content: center;
     }
 }
