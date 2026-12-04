@@ -473,10 +473,18 @@ p.miniPara {
     border-radius: 15px;
 }
 
-.imgContent a img[src="./img/shop.png"] {
+.imgContent a[href*="bigcartel"] {
+    display: block;
+    width: min(90vw, 375px);
+    margin: 15px auto;
+}
+
+.imgContent a[href*="bigcartel"] img {
+    display: block;
     width: 100%;
-    max-width: 375px;
+    max-width: none;
     height: auto;
+    margin: 0;
 }
 
 .imgContent2 {
