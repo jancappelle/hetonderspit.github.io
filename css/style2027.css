@@ -916,13 +916,10 @@ button[name=backSite] {
     .menu.active .line3 {
         transform: scaleX(1);
     }
-    .heroLogo {
+   .heroLogo {
     position: absolute;
-    top: 5%;
-    left: 5%;
-    width: 50px;
-    height: 50px;
-    transform: none;
+    left: 3%;
+    top: 20%;
     z-index: 10;
 }
 
