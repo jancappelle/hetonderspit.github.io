@@ -1146,30 +1146,64 @@ button[name=backSite] {
         z-index: 20;
     }
 }
-/* Portrait smartphone: volledige brede bandfoto tonen */
+/* Mobiele portrait hero */
 @media screen and (max-width: 767px) and (orientation: portrait) {
 
     .mainView {
         position: relative;
         min-height: 0;
-        height: calc(170px + (100vw * 1724 / 4025));
+        height: 430px;
         max-height: none;
         overflow: hidden;
-        background-color: #1A1B1D;
+        background-color: #dadccb;
     }
 
+    /* Beide bandfoto's exact over elkaar */
     .bgImage {
         position: absolute;
         top: 170px;
-        left: 0;
-        right: 0;
+        left: 50%;
+        right: auto;
         bottom: auto;
 
-        width: 100%;
-        height: calc(100vw * 1724 / 4025);
+        width: 150%;
+        height: calc(150vw * 1724 / 4025);
+
+        transform: translateX(-50%);
 
         background-size: 100% 100%;
         background-position: center;
         background-repeat: no-repeat;
+    }
+
+    /* Logo linksboven */
+    .heroLogo {
+        position: absolute;
+        top: 5%;
+        left: 5%;
+        width: 75px;
+        height: 75px;
+        transform: none !important;
+        z-index: 10;
+    }
+
+    .heroLogo img {
+        display: block;
+        width: 75px;
+        height: 75px;
+        max-width: 75px;
+        object-fit: contain;
+    }
+
+    /* Socials boven de foto */
+    .shareBtn {
+        position: absolute;
+        top: 125px;
+        left: 50%;
+        transform: translateX(-50%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        z-index: 20;
     }
 }
