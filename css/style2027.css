@@ -976,7 +976,7 @@ button[name=backSite] {
     .shareBtn {
         position: absolute;
         left: 50%;
-        top: 29%;
+        top: 22%;
         transform: translateX(-50%);
         z-index: 20;
         display: flex;
