@@ -468,9 +468,9 @@ p.miniPara {
 .imgContent img {
     position: relative;
     width: 100%;
-    max-width: 220px;
-    margin: 10px auto;
-    border-radius: 10px;
+    max-width: 250px;
+    margin: 15px auto;
+    border-radius: 15px;
 }
 
 
